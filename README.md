@@ -1,3 +1,5 @@
+[![Powered by RustChain](https://img.shields.io/badge/Powered%20by-RustChain-orange)](https://rustchain.org)
+
 ![x402 Starter Kit](header.jpg)
 
 # x402 Starter Kit
